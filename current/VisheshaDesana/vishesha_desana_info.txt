@@ -14,9 +14,9 @@ https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
 Zoom ID: 899 1349 3367
 Passcode: 100100 
 ## NOTES_LOCATION
-/images/261129_Magammana.jpeg
+# images/261129_Magammana.jpeg
 ## NOTES_LOCATION
-/documents/NotesForDesana/මුල් උපත පසු උපත.jpg
+# /documents/NotesForDesana/මුල් උපත පසු උපත.jpg
 
     
 ## CARDINFO

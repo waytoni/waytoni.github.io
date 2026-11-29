@@ -20,4 +20,9 @@ include::common::AbhidharmayeMulikaKarunu
 ## 9
 include::common::rupaparamartha
 img::/documents/NotesForDesana/0006 චක්ෂු සහ ශෝත ප්‍රසාද.jpg
+## 11
+හෘදය රූපය url::https://pitaka.lk/books/abhidharmaye-mulika-karunu/9-7.html
+## 12
+ජීවිත රූපය url::https://pitaka.lk/books/abhidharmaye-mulika-karunu/9-8.html
+ආහාර රූපය url::https://pitaka.lk/books/abhidharmaye-mulika-karunu/9-9.html
 ## 1000
