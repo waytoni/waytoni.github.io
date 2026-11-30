@@ -6,6 +6,7 @@ body {
   margin: 0;
   font-family: 'Noto Sans Sinhala', Arial, sans-serif;
 }
+.dd-head { display:block; padding:6px 16px; font-size:.8em; opacity:.7; font-weight:600; }
 
 .topnav {
   overflow: hidden;
