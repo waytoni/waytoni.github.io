@@ -36,29 +36,30 @@
 <body>
     <div class="topnav" id="Topnavbar">
     <a href="/index.html" class="active"><i style="font-size:24px" class="fa">&#xf015;</i></a>
-    <a href="/All_Playlists/SiyaluDesana.html">පසුගිය සහ සියලුම දේශනා</a>
+    <a href="/All_Playlists/SiyaluDesana.html">සියලු දේශනා මාලා</a>
     <a href="/Paramartha_Video/Paramartha_Video.html">පරමාර්ථ ලෝකය දේශනා </a>
     <a href="/Anichcha_Dukka_Anathma_Series/Anichcha_Dukka_Anathma.html">අනිච්ච, දුක්ඛ, අනත්ත දේශනා </a>
     <a href="/ChiththaChaithasika/index.html">චිත්ත සහ චෛතසික</a>
     <div class="dropdown">
-        <button class="dropbtn">දැනට පැවැත්වෙන දේශනා
+        <button class="dropbtn">වත්මන් දේශනා මාලා
             <i class="fa fa-caret-down"></i>
         </button>
         <div class="dropdown-content">
-            <a href="/current/RuwanweliMahaSeya/RuwanweliMahaSeya.html">පොහොදින රුවන්වැලි මහා සෑ අභියස පැවෙත්වෙන
-                දේශනා මාලාව</a>
+            <span class="dd-head">දැනට පැවැත්වෙන දේශනා මාලා</span>
+            <a href="/current/RuwanweliMahaSeya/RuwanweliMahaSeya.html">පොහොදින රුවන්වැලි මහා සෑ අභියස පැවෙත්වෙන දේශනා මාලාව</a>
             <a href="/current/KalutaraBodhiyaM/M_series.html">කළුතර බෝධි පරිශ්‍රයේදී පැවෙත්වෙන දේශනා මාලාව (M series)</a>
             <a href="/current/AbhidharmaAruthE/AbhidharmaAruthE.html">පොල්ගස්ඕවිට පැවෙත්වෙන දේශනා මාලාව (E කන්ඩායම)</a>
-            <a href="/current/ThalawathugodaC/ThalawathugodaC.html">තලවතුගොඩ පැවෙත්වෙන දේශනා මාලාව (C කන්ඩාය)</a>
+            <a href="/current/ThalawathugodaC/ThalawathugodaC.html">තලවතුගොඩ පැවෙත්වෙන දේශනා මාලාව (C කණ්ඩායම)</a>
             <a href="/current/MaharagamaB/MaharagamaB.html">මහරගම පැවෙත්වෙන දේශනා මාලාව (B කන්ඩායම)</a>
             <a href="/current/HomagamaA/HomagamaA.html">හෝමාගම පැවෙත්වෙන දේශනා මාලාව</a>
             <a href="/current/AnuradhapuraA/AnuradhapuraA.html">අනුරාධපුරයේ පැවෙත්වෙන දේශනා මාලාව</a>
             <a href="/current/VisheshaDesana/index.html">විශේෂ දේශනා</a>
+            <span class="dd-head">මෑතකදී අවසන් වූ දේශනා මාලා</span>
             <a href="/completed/AbhidharmaSeries/A_series/index.html">2020-24 තුන්කල්හි වෙනස් නොවන ලොව එකම විශ්ව දර්ශනය දේශනා</a>
             <a href="/completed/KalutaraBodhiya/L_series/L_series.html">2025-26 කළුතර බෝධි පරිශ්‍රයේදී පැවැත්වුන දේශනා මාලාව (L series)</a>
             <a href="/completed/AbhidharmaAruth/D_series/AbhidharmaAruthD.html">2025-26 පොල්ගස්ඕවිට පැවැත්වුන දේශනා මාලාව (D කන්ඩායම)</a>
             <a href="/completed/Maharagama/MaharagamaA/MaharagamaA.html">2025-26 මහරගම පැවැත්වුන දේශනා මාලාව (A කන්ඩායම)</a>
-            <a href="/completed/Thalawathugoda/ThalawathugodaB/ThalawathugodaB.html">2025-26 තලවතුගොඩ පැවැත්වුන දේශනා මාලාව (B කන්ඩාය)</a>
+            <a href="/completed/Thalawathugoda/ThalawathugodaB/ThalawathugodaB.html">2025-26 තලවතුගොඩ පැවැත්වුන දේශනා මාලාව (B කණ්ඩායම)</a>
         </div>
     </div>
     <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="navFunction()">&#9776;</a>
@@ -247,6 +248,7 @@
 
             const notesContainer = document.getElementById('notes');
             notesContainer.innerHTML = notes || '<p>මෙම දේශනාව සඳහා සටහන් නොමැත.</p>';
+            // notesContainer.innerHTML = notes || '<p> </p>';
         }
 
 
@@ -298,6 +300,7 @@
             }
             const notesContainer = document.getElementById('notes');
             notesContainer.innerHTML = notes || '<p>මෙම දේශනාව සඳහා සටහන් නොමැත.</p>';
+            // notesContainer.innerHTML = notes || '<p> </p>';
         }
 
         // Function to display the requested entry (via ?v=1..N) or the default entry on initial load
