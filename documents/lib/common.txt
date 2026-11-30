@@ -29,3 +29,5 @@ img::/documents/NotesForDesana/0002 රූප පරමාර්ථ.jpg"
 <a href="https://drive.google.com/drive/folders/1hjsWyz-ExyKOTIt42eiYBF7k0R6j7_8z" target="_blank">කළුතර බෝධි පරිශ්‍රයේදී පැවෙත්වෙන දහතුන්වන (M) කන්ඩායමේ දේශනා සඳහා PDF සටහන්</a>
 ## KalutaraMSummary
 <a href="/current/KalutaraBodhiyaM/docs/M_series_notes.html" target="_blank">කළුතර බෝධි පරිශ්‍රයේදී පැවෙත්වෙන දහතුන්වන (M) කන්ඩායමේ දේශනා සඳහා PDF සහ HTML සටහන්</a>
+## ChiththaChaithasika
+චිත්ත සහ චෛතසික සටහන url::https://waytoni.com/ChiththaChaithasika/ChiththaChaithasika.html

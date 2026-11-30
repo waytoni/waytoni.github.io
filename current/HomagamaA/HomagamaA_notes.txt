@@ -113,6 +113,8 @@ img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය 
 include::common::HomagamaAllNotes
 img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය සාරාංශය.jpeg
 ## 24
+pdf::docs/24 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 024 - 2026 11 28.pdf
+include::common::ChiththaChaithasika
 include::common::HomagamaAllNotes
 ## 25
 include::common::HomagamaAllNotes
