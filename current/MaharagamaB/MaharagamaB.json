@@ -218,5 +218,15 @@
           "date_string": "2026-Nov-17",
           "line_number": 22,
           "notes": ""
+     },
+     {
+          "index": 23,
+          "comment": "හේතු ඵල දහම",
+          "url": "https://www.youtube.com/watch?v=_Ln25A1imN8",
+          "date": "2026-12-01",
+          "video_id": "_Ln25A1imN8",
+          "date_string": "2026-Dec-01",
+          "line_number": 23,
+          "notes": ""
      }
 ]
