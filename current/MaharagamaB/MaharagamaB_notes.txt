@@ -15,5 +15,9 @@ img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 ## 19
 මාරයෝ පස්දෙන url::https://pitaka.lk/books/bodhi-poojawa/12.html
+## 23
+අකුශල සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-1.html
+සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය pdf::/documents/SutraPDFs/සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය.pdf
+img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය සාරාංශය.jpeg
 ## 99
 ## 1000
