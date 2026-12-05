@@ -117,6 +117,10 @@ pdf::docs/24 ශාසනවර්ධනාරාමය හෝමාගම ම�
 include::common::ChiththaChaithasika
 include::common::HomagamaAllNotes
 ## 25
+අකුශල සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-1.html
+මිශ්‍ර‍ක සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-2.html
+බෝධිපාක්ෂික සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-3.html
+සර්ව සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-4.html
 include::common::HomagamaAllNotes
 ## 26
 include::common::HomagamaAllNotes
