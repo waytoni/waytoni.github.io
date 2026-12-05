@@ -19,5 +19,9 @@ img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 අකුශල සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-1.html
 සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය pdf::/documents/SutraPDFs/සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය.pdf
 img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය සාරාංශය.jpeg
+## 24
+include::common::ChiththaChaithasika
+## 25
+include::common::ChiththaChaithasika
 ## 99
 ## 1000

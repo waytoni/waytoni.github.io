@@ -25,4 +25,5 @@ img::/documents/NotesForDesana/0006 චක්ෂු සහ ශෝත ප්‍�
 ## 12
 ජීවිත රූපය url::https://pitaka.lk/books/abhidharmaye-mulika-karunu/9-8.html
 ආහාර රූපය url::https://pitaka.lk/books/abhidharmaye-mulika-karunu/9-9.html
+include::common::ChiththaChaithasika
 ## 1000
