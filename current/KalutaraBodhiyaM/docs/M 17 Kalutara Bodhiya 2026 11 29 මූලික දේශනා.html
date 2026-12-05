@@ -90,7 +90,31 @@
                 font-size: 1.3rem;
             }
         }
-    </style>
+
+  .sanyojana-table {
+    border-collapse: collapse;
+    height: 1px; /* Required so height: 100% works inside rowspan cells */
+    /* font-family: sans-serif; */
+  }
+  .sanyojana-table th,
+  .sanyojana-table td {
+    padding: 6px 10px;
+    text-align: left;
+  }
+  .sanyojana-table th {
+    border-bottom: 2px solid currentColor;
+  }
+  .sanyojana-table td.brace-cell {
+    padding: 2px 4px;
+    height: 100%;
+    vertical-align: middle;
+  }
+  .brace-svg {
+    width: 16px;
+    height: 100%;
+    display: block;
+  }
+</style>
 </head>
 <body>
     <div class="topnav" id="Topnavbar">
@@ -115,18 +139,70 @@
 
     <p>(ලෝකෝත්තර මාර්ග සිත් වන සෝවාන්, සකෘදාගාමී, අනාගාමී, අරහත් යන්නාවූ මාර්ග සිත්) එනම් අරහත් මාර්ග සිත පහල වනවාත් සමගම කෙලෙස් ධර්මතාවන්හි සමුච්ඡේද ප්‍රහාණය (කෙලෙස් නැවත මතු නොවන සේ ප්‍රහාණය) සිදුවේ. එහිදී මෙම සිත් පහල වන අවස්ථාවන්හී ඒ ඒ මට්ටමින් දුක පිරිසිඳ දැකීම, හේතුව ප්‍රහාණය කිරීම (තෘෂ්ණාව ආදී හේතු නැති කිරීම), නිවන අරමුණු කිරීම, මාර්ග අංග වැඩීම යන්නාවූ සිව් කෘත්‍යන් එසේ පහල වන්නාවූ මාර්ග සිත් මගින් (සිතෙහි යෙදෙන්නාවූ ප්‍රඥා ආදී ඒ ඒ සිත්හී යෙදෙන්නාවූ චෛතසික වලිනි) සිදු කෙරේ. මෙසේ මාර්ග සිත් පහල වීම් වශයෙන් ඕරම්භාගීය සංයෝජන (කාම ලෝකයන්හී බැඳ තබන්නාවූ සංයෝජන) හා උද්ධම්භාගීය සංයෝජන (රූපාරූප ලෝකවල බැඳ තබන්නාවූ සංයෝජන) ඒ ඒ මාර්ග සිත් අනුව ප්‍රහාණය වීම සිදුවේ එලෙසින්</p>
 
-    <div class="tablewrap">
-    <table>
-    <thead><tr><th>ඕරම්භාගිය සංයෝජන</th><th>මාර්ග සිත</th><th>උද්ධම්භාගිය සංයෝජන</th><th>මාර්ග සිත</th></tr></thead>
-    <tbody>
-    <tr><td>1. සක්කාය දිට්ඨි</td><td class="path" rowspan="3">සෝවාන්</td><td>6. රූපරාග</td><td class="path" rowspan="5">අරහත්</td></tr>
-    <tr><td>2. විචිකිච්ඡා</td><td>7. අරූපරාග</td></tr>
-    <tr><td>3. සීලබ්බත පරාමාස</td><td>8. මාන</td></tr>
-    <tr><td>4. කාමරාග</td><td class="path">අනාගාමී (සම්පූර්ණ)</td><td>9. උද්ධච්ච</td></tr>
-    <tr><td>5. පටිඝ (ව්‍යාපාද)</td><td class="path">අනාගාමී (සම්පූර්ණ)</td><td>10. අවිජ්ජා</td></tr>
-    </tbody>
-    </table>
-    </div>
+
+<!-- Reusable brace definition (hidden) -->
+<svg style="display: none;" aria-hidden="true">
+  <symbol id="curly-brace" viewBox="0 0 24 100" preserveAspectRatio="none">
+    <path 
+      d="M 4 2 C 12 2, 12 6, 12 14 L 12 42 C 12 48, 16 50, 20 50 C 16 50, 12 52, 12 58 L 12 86 C 12 94, 12 98, 4 98" 
+      fill="none" 
+      stroke="currentColor" 
+      stroke-width="2" 
+      stroke-linecap="round" 
+      stroke-linejoin="round"
+      vector-effect="non-scaling-stroke" 
+    />
+  </symbol>
+</svg>
+
+<table class="sanyojana-table">
+  <thead>
+    <tr>
+      <th>ඕරම්භාගිය සංයෝජන</th>
+      <th></th>
+      <th>මාර්ග සිත</th>
+      <th>උද්ධම්භාගිය සංයෝජන</th>
+      <th></th>
+      <th>මාර්ග සිත</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. සක්කාය දිට්ඨි</td>
+      <td class="path brace-cell" rowspan="3">
+        <svg class="brace-svg" aria-hidden="true"><use href="#curly-brace" /></svg>
+      </td>
+      <td class="path" rowspan="3">සෝවාන්</td>
+      <td>6. රූපරාග</td>
+      <td class="brace-cell" rowspan="5">
+        <svg class="brace-svg" aria-hidden="true"><use href="#curly-brace" /></svg>
+      </td>
+      <td rowspan="5">අරහත්</td>
+    </tr>
+    <tr>
+      <td>2. විචිකිච්ඡා</td>
+      <td>7. අරූපරාග</td>
+    </tr>
+    <tr>
+      <td>3. සීලබ්බත පරාමාස</td>
+      <td>8. මාන</td>
+    </tr>
+    <tr>
+      <td>4. කාමරාග</td>
+      <td class="path brace-cell" rowspan="2">
+        <svg class="brace-svg" aria-hidden="true"><use href="#curly-brace" /></svg>
+      </td>
+      <td class="path" rowspan="2">අනාගාමී (සම්පූර්ණ)</td>
+      <td>9. උද්ධච්ච</td>
+    </tr>
+    <tr>
+      <td>5. පටිඝ (ව්‍යාපාද)</td>
+      <td>10. අවිජ්ජා</td>
+    </tr>
+  </tbody>
+</table>
+
+
     <!--
     <p>| ඕරම්භාගීය සංයෝජන | මාර්ග සිත | උද්ධම්භාගීය සංයෝජන | මාර්ග සිත | | --- | --- | --- | --- | | 1. සක්කාය දිට්ඨි | සෝවාන් | 6. රූපරාග | අරහත් | | 2. විචිකිච්ඡා | සෝවාන් | 7. අරූපරාග | අරහත් | | 3. සීලබ්බත පරාමාස | සෝවාන් | 8. මාන | අරහත් | | 4. කාමරාග | අනාගාමී (සම්පූර්ණ) | 9. උද්ධච්ච | අරහත් | | 5. පටිඝ (ව්‍යාපාද) | අනාගාමී (සම්පූර්ණ) | 10. අවිජ්ජා | අරහත් |</p>
 -->
@@ -148,18 +224,15 @@
                     <td>චක්ඛු විඤ්ඤාණය (ස්කන්ධ 5 කි)</td>
                 </tr>
                 <tr>
-                    <td>ශබ්ද</td><td>කන/සෝත</td>
-                    <td>මූල චිත්තය/විඤ්ඤාණය</td>
+                    <td>ශබ්ද</td><td>කන/සෝත</td><td>මූල චිත්තය/විඤ්ඤාණය</td>
                     <td>සෝත විඤ්ඤාණය (ස්කන්ධ 5 කි)</td>
                 </tr>
                 <tr>
-                    <td>ගන්ධ</td><td>නාසය/ඝාන</td>
-                    <td>මූල චිත්තය/විඤ්ඤාණය</td>
+                    <td>ගන්ධ</td><td>නාසය/ඝාන</td><td>මූල චිත්තය/විඤ්ඤාණය</td>
                     <td>ඝාන විඤ්ඤාණය (ස්කන්ධ 5 කි)</td>
                 </tr>
                 <tr>
-                    <td>රස</td><td>දිව/ජිව්හා</td>
-                    <td>මූල චිත්තය/විඤ්ඤාණය</td>
+                    <td>රස</td><td>දිව/ජිව්හා</td><td>මූල චිත්තය/විඤ්ඤාණය</td>
                     <td>ජිව්හා විඤ්ඤාණය (ස්කන්ධ 5 කි)</td>
                 </tr>
                 <tr>
