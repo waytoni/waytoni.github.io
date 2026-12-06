@@ -121,6 +121,8 @@ include::common::HomagamaAllNotes
 මිශ්‍ර‍ක සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-2.html
 බෝධිපාක්ෂික සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-3.html
 සර්ව සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-4.html
+PDF: pdf::docs/25 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 025 - 2026 12 05.pdf
+HTML: URL::docs/25 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 025 - 2026 12 05.html
 include::common::HomagamaAllNotes
 ## 26
 include::common::HomagamaAllNotes
