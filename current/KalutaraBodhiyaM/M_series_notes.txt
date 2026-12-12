@@ -77,6 +77,8 @@ PDF: pdf::docs/M 17 Kalutara Bodhiya 2026 11 29 මූලික දේශනා.
 HTML: URL::docs/M 17 Kalutara Bodhiya 2026 11 29 මූලික දේශනා.html
 include::common::KalutaraMSummary
 ## 18
+PDF: pdf::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.pdf
+HTML: URL::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.html
 include::common::KalutaraMSummary
 ## 19
 include::common::KalutaraMSummary
