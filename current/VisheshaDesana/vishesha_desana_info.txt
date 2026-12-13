@@ -1,4 +1,22 @@
 
+## CARDINFO
+## DATE 
+2026-12-07
+## TITLE 
+නිවන් මග උදෙසා දර්ශන ඥාණය මූලික දේශනා - දෙණියාය ශ්‍රී පුෂ්පාරාම මහා විහාරය 2026 12 07
+# ## YOUTUBE_LINK
+
+## NOTES_DESCRIPTION
+# මහා නිදාන සූත්‍රය විස්තරය සංස්කරණය කරන ලද සටහන
+## ZOOMINFO
+https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
+Zoom ID: 899 1349 3367
+Passcode: 100100 
+## NOTES_LOCATION
+/images/dec17.jpeg
+## NOTES_LOCATION
+# /documents/NotesForDesana/මුල් උපත පසු උපත.jpg
+
 
 ## CARDINFO
 ## DATE 
