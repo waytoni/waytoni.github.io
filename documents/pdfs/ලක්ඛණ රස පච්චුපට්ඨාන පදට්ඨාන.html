@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ධර්මයක් අවබෝධ වන ක්‍රම රටාව — ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Sinhala & Noto Serif Sinhala -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        parchment: '#FAF7F2',
+                        parchmentDark: '#F2ECE1',
+                        ink: '#2C241E',
+                        inkLight: '#5A4D41',
+                        gold: '#B8860B',
+                        goldLight: '#D4AF37',
+                        saffron: '#A0522D',
+                        saffronLight: '#FDF6F0',
+                        sage: '#4A6B5D'
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans Sinhala"', 'sans-serif'],
+                        serif: ['"Noto Serif Sinhala"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom scrollbar & subtle parchment texture */
+        body {
+            background-color: #FAF7F2;
+            color: #2C241E;
+            background-image: radial-gradient(#D4AF3718 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+
+        .serif-heading {
+            font-family: 'Noto Serif Sinhala', serif;
+        }
+
+        /* Smooth fade transitions for interactive components */
+        .fade-in {
+            animation: fadeIn 0.35s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom subtle card shadow */
+        .dhamma-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(184, 134, 11, 0.22);
+            box-shadow: 0 4px 20px -2px rgba(44, 36, 30, 0.05);
+            transition: all 0.25s ease;
+        }
+
+        .dhamma-card:hover {
+            border-color: rgba(184, 134, 11, 0.45);
+            box-shadow: 0 10px 25px -5px rgba(44, 36, 30, 0.08);
+        }
+
+        /* Hidden cell blur effect for Self-Test Mode */
+        .cell-hidden {
+            filter: blur(5px);
+            user-select: none;
+            cursor: pointer;
+            background-color: #F2ECE1;
+            border-radius: 0.5rem;
+            transition: all 0.25s ease;
+        }
+        .cell-hidden:hover {
+            filter: blur(3px);
+            background-color: #EADFC8;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold/20 selection:text-ink">
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-parchment/95 backdrop-blur-md border-b border-gold/25 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand / Logo -->
+                <a href="#top" class="flex items-center gap-2.5 group">
+                    <span class="w-8 h-8 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-white transition-colors">
+                        <!-- Dharmachakra / Lotus Minimal SVG -->
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="9"/>
+                            <circle cx="12" cy="12" r="2.5"/>
+                            <path d="M12 3v6.5M12 14.5V21M3 12h6.5M14.5 12H21M5.6 5.6l4.6 4.6M13.8 13.8l4.6 4.6M18.4 5.6l-4.6 4.6M10.2 13.8l-4.6 4.6"/>
+                        </svg>
+                    </span>
+                    <span class="font-serif font-bold text-base sm:text-lg text-ink tracking-tight">ධර්ම විග්‍රහය</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium">
+                    <a href="#sec-flow" class="px-3 py-2 rounded-lg text-inkLight hover:text-ink hover:bg-gold/10 transition">ක්‍රම රටාව</a>
+                    <a href="#sec-4q" class="px-3 py-2 rounded-lg text-inkLight hover:text-ink hover:bg-gold/10 transition">ප්‍රශ්න හතර</a>
+                    <a href="#sec-dosa" class="px-3 py-2 rounded-lg text-inkLight hover:text-ink hover:bg-gold/10 transition">ක්‍රෝධය (දෝස)</a>
+                    <a href="#sec-visuddhi" class="px-3 py-2 rounded-lg text-inkLight hover:text-ink hover:bg-gold/10 transition">ධර්ම 6ක්</a>
+                    <a href="#sec-lokiya" class="px-3 py-2 rounded-lg text-inkLight hover:text-ink hover:bg-gold/10 transition">චතුරාර්ය සත්‍යය</a>
+                    <a href="#sec-quiz" class="ml-2 px-3.5 py-2 rounded-full bg-saffron text-white hover:bg-saffron/90 shadow-sm transition flex items-center gap-1.5">
+                        <span>ප්‍රශ්න හතරේ පුහුණුව</span>
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="මෙනුව විවෘත කරන්න" class="md:hidden p-2 rounded-lg text-ink hover:bg-gold/10 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-parchment border-b border-gold/25 px-4 pt-2 pb-4 space-y-1">
+            <a href="#sec-flow" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-ink hover:bg-gold/10">1. අවබෝධ වන ක්‍රම රටාව</a>
+            <a href="#sec-4q" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-ink hover:bg-gold/10">2. ප්‍රශ්න හතරේ ක්‍රමය</a>
+            <a href="#sec-dosa" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-ink hover:bg-gold/10">3. ක්‍රෝධය (දෝස) සහ ප්‍රායෝගික පාඩම</a>
+            <a href="#sec-visuddhi" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-ink hover:bg-gold/10">4. තවත් ධර්ම කීපයක් (පරීක්ෂාව)</a>
+            <a href="#sec-lokiya" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-ink hover:bg-gold/10">5. ලෞකික ධර්ම සහ චතුරාර්ය සත්‍යය</a>
+            <a href="#sec-quiz" class="mobile-link block mt-2 px-3 py-2.5 rounded-lg text-base font-semibold bg-saffron text-white text-center">ප්‍රශ්න හතරේ පුහුණුව (Quiz)</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="relative pt-12 pb-16 sm:pt-16 sm:pb-20 px-4 sm:px-6 border-b border-gold/20 bg-gradient-to-b from-parchmentDark/60 to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs sm:text-sm font-medium mb-6">
+                <span>අභිධර්ම හා සූත්‍ර අධ්‍යයන සටහන</span>
+            </div>
+            
+            <h1 class="serif-heading text-3xl sm:text-5xl font-bold text-ink leading-tight mb-5">
+                ධර්මයක් අවබෝධ වන ක්‍රම රටාව
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-inkLight font-medium leading-relaxed max-w-2xl mx-auto mb-8">
+                තින්නං සංගතියේ සිට ප්‍රඥාවෙන් විග්‍රහය දක්වා — <span class="text-saffron font-semibold">ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන</span>
+            </p>
+
+            <!-- 4 Pillars Quick Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
+                <div class="dhamma-card rounded-xl p-3 text-center">
+                    <div class="text-xs text-gold font-semibold uppercase tracking-wider mb-0.5">01</div>
+                    <div class="font-serif font-bold text-ink text-base sm:text-lg">ලක්ඛණ</div>
+                    <div class="text-xs text-inkLight mt-0.5">හඳුනා ගැනීම</div>
+                </div>
+                <div class="dhamma-card rounded-xl p-3 text-center">
+                    <div class="text-xs text-gold font-semibold uppercase tracking-wider mb-0.5">02</div>
+                    <div class="font-serif font-bold text-ink text-base sm:text-lg">රස</div>
+                    <div class="text-xs text-inkLight mt-0.5">රාජකාරිය</div>
+                </div>
+                <div class="dhamma-card rounded-xl p-3 text-center">
+                    <div class="text-xs text-gold font-semibold uppercase tracking-wider mb-0.5">03</div>
+                    <div class="font-serif font-bold text-ink text-base sm:text-lg">පච්චුපට්ඨාන</div>
+                    <div class="text-xs text-inkLight mt-0.5">පෙනීම / ප්‍රතිඵලය</div>
+                </div>
+                <div class="dhamma-card rounded-xl p-3 text-center">
+                    <div class="text-xs text-gold font-semibold uppercase tracking-wider mb-0.5">04</div>
+                    <div class="font-serif font-bold text-ink text-base sm:text-lg">පදට්ඨාන</div>
+                    <div class="text-xs text-inkLight mt-0.5">ළඟම හේතුව</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-20">
+
+        <!-- SECTION 1: තින්නං සංගතියේ සිට ප්‍රඥාවෙන් විග්‍රහය දක්වා -->
+        <section id="sec-flow" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold tracking-wider uppercase text-saffron">පළමු කොටස · අවබෝධ ක්‍රියාවලිය</span>
+                <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                    තින්නං සංගතියේ සිට ප්‍රඥාවෙන් විග්‍රහය දක්වා
+                </h2>
+                <p class="text-inkLight mt-2 text-sm sm:text-base">
+                    අරමුණක් සිතට හමුවූ මොහොතේ සිට යථාභූත අවබෝධය දක්වා සිදුවන පියවර 5ක ධර්ම රටාව:
+                </p>
+            </div>
+
+            <!-- Flow Steps Container -->
+            <div class="relative space-y-6">
+                <!-- Vertical connecting line on desktop -->
+                <div class="hidden sm:block absolute left-7 top-8 bottom-8 w-0.5 bg-gradient-to-b from-gold via-saffron to-sage opacity-30"></div>
+
+                <!-- Step 1 -->
+                <div class="relative flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-gold text-white font-serif font-bold text-xl flex items-center justify-center shrink-0 shadow-md z-10">
+                        1
+                    </div>
+                    <div class="dhamma-card rounded-2xl p-5 sm:p-6 w-full">
+                        <h3 class="serif-heading text-lg sm:text-xl font-bold text-ink mb-2">තින්නං සංගතිය</h3>
+                        <div class="bg-parchmentDark/80 rounded-xl p-4 border border-gold/20 flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 text-base sm:text-lg font-medium text-ink">
+                            <span class="px-3 py-1 bg-white rounded-lg shadow-xs border border-gold/20">ඇස</span>
+                            <span class="text-gold font-bold">+</span>
+                            <span class="px-3 py-1 bg-white rounded-lg shadow-xs border border-gold/20">රූපය</span>
+                            <span class="text-gold font-bold">+</span>
+                            <span class="px-3 py-1 bg-white rounded-lg shadow-xs border border-gold/20">විඤ්ඤාණය</span>
+                            <span class="text-saffron font-bold">=</span>
+                            <span class="px-3.5 py-1 bg-saffron text-white rounded-lg font-bold shadow-xs">ඵස්සය</span>
+                        </div>
+                        <p class="mt-3 text-sm text-inkLight italic">
+                            “තිණ්ණං සංගති ඵස්සො” — <span class="not-italic font-medium text-ink">(මධුපිණ්ඩික සූත්‍රය)</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-gold text-white font-serif font-bold text-xl flex items-center justify-center shrink-0 shadow-md z-10">
+                        2
+                    </div>
+                    <div class="dhamma-card rounded-2xl p-5 sm:p-6 w-full">
+                        <h3 class="serif-heading text-lg sm:text-xl font-bold text-ink mb-3">
+                            තින්නං සංගතියේ හේතුවෙන් පංචස්කන්ධය පහළ වීම
+                        </h3>
+                        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                            <div class="p-3 rounded-xl bg-parchmentDark text-center border border-gold/20">
+                                <span class="block text-xs text-inkLight">ස්කන්ධ 1</span>
+                                <span class="font-bold text-ink text-base">රූප</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-parchmentDark text-center border border-gold/20">
+                                <span class="block text-xs text-inkLight">ස්කන්ධ 2</span>
+                                <span class="font-bold text-ink text-base">වේදනා</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-parchmentDark text-center border border-gold/20">
+                                <span class="block text-xs text-inkLight">ස්කන්ධ 3</span>
+                                <span class="font-bold text-ink text-base">සඤ්ඤා</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-parchmentDark text-center border border-gold/20">
+                                <span class="block text-xs text-inkLight">ස්කන්ධ 4</span>
+                                <span class="font-bold text-ink text-base">සංස්කාර</span>
+                            </div>
+                            <div class="col-span-2 sm:col-span-1 p-3 rounded-xl bg-gold/15 text-center border border-gold/40">
+                                <span class="block text-xs text-saffron font-medium">දැනගන්නා ස්කන්ධය</span>
+                                <span class="font-bold text-ink text-base">විඤ්ඤාණ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-gold text-white font-serif font-bold text-xl flex items-center justify-center shrink-0 shadow-md z-10">
+                        3
+                    </div>
+                    <div class="dhamma-card rounded-2xl p-5 sm:p-6 w-full">
+                        <h3 class="serif-heading text-lg sm:text-xl font-bold text-ink mb-2">
+                            විඤ්ඤාණයෙන් ස්කන්ධ හතර දැනගැනීම
+                        </h3>
+                        <p class="text-base text-ink font-medium mb-2">
+                            රූප · වේදනා · සඤ්ඤා · සංස්කාර දැනගැනීම = <span class="px-2.5 py-0.5 rounded-md bg-gold/15 text-saffron font-bold">“ජීවත් වීම”</span>
+                        </p>
+                        <p class="text-sm sm:text-base text-inkLight leading-relaxed">
+                            මෙම දැනගැනීම සිදු වන්නේ <strong class="text-ink">ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන</strong> යන ක්‍රම හතරෙනි.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 (Interactive Decision Branch) -->
+                <div class="relative flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-saffron text-white font-serif font-bold text-xl flex items-center justify-center shrink-0 shadow-md z-10">
+                        4
+                    </div>
+                    <div class="dhamma-card rounded-2xl p-5 sm:p-6 w-full border-saffron/30">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-gold/20">
+                            <div>
+                                <span class="text-xs font-semibold text-saffron uppercase">තීරණාත්මක විමසුම</span>
+                                <h3 class="serif-heading text-lg sm:text-xl font-bold text-ink">
+                                    පංචස්කන්ධය තුළ නුවණ (ප්‍රඥාව) ඇත්ද?
+                                </h3>
+                            </div>
+                            <!-- Interactive View Switcher -->
+                            <div class="inline-flex rounded-xl bg-parchmentDark p-1 border border-gold/25 self-start">
+                                <button type="button" onclick="setStep4View('both')" id="btn-view-both" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-ink shadow-xs transition">
+                                    දෙකම සසඳන්න
+                                </button>
+                                <button type="button" onclick="setStep4View('no')" id="btn-view-no" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-inkLight hover:text-ink transition">
+                                    නැත (4අ)
+                                </button>
+                                <button type="button" onclick="setStep4View('yes')" id="btn-view-yes" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-inkLight hover:text-ink transition">
+                                    ඇත (4ආ)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Comparison Cards -->
+                        <div id="step4-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
+                            <!-- 4අ: Without Wisdom -->
+                            <div id="card-4a" class="rounded-xl bg-parchmentDark/70 border border-ink/15 p-5 flex flex-col justify-between transition-all">
+                                <div>
+                                    <div class="flex items-center justify-between mb-3">
+                                        <span class="px-2.5 py-1 rounded-md bg-ink/10 text-ink font-bold text-xs">නැත · 4අ</span>
+                                        <span class="text-xs text-inkLight">සාමාන්‍ය ස්වභාවය</span>
+                                    </div>
+                                    <h4 class="serif-heading text-lg font-bold text-ink mb-4">විඤ්ඤාණයෙන් දැනගැනීම</h4>
+                                    
+                                    <ul class="space-y-2.5 text-sm">
+                                        <li class="flex items-center justify-between py-1.5 border-b border-ink/10">
+                                            <span class="font-medium text-ink">ලක්ඛණ</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 border-b border-ink/10">
+                                            <span class="font-medium text-ink">රස</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 border-b border-ink/10">
+                                            <span class="font-medium text-ink">පච්චුපට්ඨාන</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 bg-amber-100/70 px-2 rounded-lg">
+                                            <span class="font-bold text-saffron">පදට්ඨාන</span>
+                                            <span class="px-2 py-0.5 rounded bg-amber-200 text-amber-950 font-bold text-xs">අප්‍රකටයි, දුර්වලයි</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="mt-5 pt-4 border-t border-ink/10 bg-white/70 rounded-lg p-3.5 text-sm">
+                                    <span class="font-bold text-saffron block mb-1">උපමාව: ගැමියා කහවණුව දකින්නා සේ</span>
+                                    <p class="text-inkLight leading-relaxed">
+                                        හැඩයත් වටිනාකමත් දනී, නමුත් එය සෑදූ තැන නොදනී.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 4ආ: With Wisdom -->
+                            <div id="card-4b" class="rounded-xl bg-gradient-to-br from-gold/10 to-saffronLight border-2 border-gold/40 p-5 flex flex-col justify-between transition-all">
+                                <div>
+                                    <div class="flex items-center justify-between mb-3">
+                                        <span class="px-2.5 py-1 rounded-md bg-gold text-white font-bold text-xs">ඇත · 4ආ</span>
+                                        <span class="text-xs font-semibold text-saffron">යෝනිසෝ මනසිකාරයෙන් ප්‍රඥාව වැඩීම</span>
+                                    </div>
+                                    <h4 class="serif-heading text-lg font-bold text-ink mb-4">ප්‍රඥාවෙන් දැනගැනීම</h4>
+                                    
+                                    <ul class="space-y-2.5 text-sm">
+                                        <li class="flex items-center justify-between py-1.5 border-b border-gold/20">
+                                            <span class="font-medium text-ink">ලක්ඛණ</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 border-b border-gold/20">
+                                            <span class="font-medium text-ink">රස</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 border-b border-gold/20">
+                                            <span class="font-medium text-ink">පච්චුපට්ඨාන</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-medium text-xs">ප්‍රකටයි</span>
+                                        </li>
+                                        <li class="flex items-center justify-between py-1.5 bg-emerald-100/80 px-2 rounded-lg">
+                                            <span class="font-bold text-emerald-950">පදට්ඨාන</span>
+                                            <span class="px-2 py-0.5 rounded bg-emerald-700 text-white font-bold text-xs">ඉතා ප්‍රකටයි</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="mt-5 pt-4 border-t border-gold/25 bg-white/90 rounded-lg p-3.5 text-sm">
+                                    <span class="font-bold text-gold block mb-1">උපමාව: කාසි පරීක්ෂකයා සේ</span>
+                                    <p class="text-inkLight leading-relaxed">
+                                        කවර ගමේ, කවර ආචාර්යයකු සෑදූවද යන්න පවා දනී.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-sage text-white font-serif font-bold text-xl flex items-center justify-center shrink-0 shadow-md z-10">
+                        5
+                    </div>
+                    <div class="dhamma-card rounded-2xl p-5 sm:p-6 w-full border-sage/40 bg-gradient-to-r from-white to-emerald-50/40">
+                        <h3 class="serif-heading text-lg sm:text-xl font-bold text-ink mb-2">
+                            තින්නං සංගතියට අරමුණු වූ ධර්මය පිළිබඳ විග්‍රහය
+                        </h3>
+                        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sage text-white font-serif font-bold text-base sm:text-lg shadow-xs mt-1">
+                            <span>✦ යථාභූත අවබෝධය</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sources Box -->
+            <div class="mt-8 rounded-2xl bg-parchmentDark/90 border border-gold/30 p-5 text-sm text-inkLight space-y-2">
+                <div class="font-bold text-ink flex items-center gap-2">
+                    <span class="text-gold">❖</span> මූලාශ්‍ර සටහන:
+                </div>
+                <p>
+                    <strong>මධුපිණ්ඩික සූත්‍රය (ම.නි.)</strong> – තිණ්ණං සංගතිය · 
+                    <strong>ඛජ්ජනීය සූත්‍රය (සං.නි.)</strong> – ස්කන්ධ පහ · 
+                    <strong>විසුද්ධිමග්ගය 14</strong> – කහවණු උපමාව (සඤ්ඤා, විඤ්ඤාණ, පඤ්ඤා).
+                </p>
+                <p class="text-xs sm:text-sm italic text-saffron">
+                    “විඤ්ඤාණයට පදට්ඨානය අප්‍රකටයි” යන විග්‍රහය දේශකයාගේ ඉගැන්වීමේ ආකෘතියයි.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 2: පහසුම ක්‍රමය: "ප්‍රශ්න හතරේ ක්‍රමය" -->
+        <section id="sec-4q" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold tracking-wider uppercase text-saffron">දෙවන කොටස · සරල ප්‍රවේශය</span>
+                <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                    පහසුම ක්‍රමය: “ප්‍රශ්න හතරේ ක්‍රමය”
+                </h2>
+                <p class="text-inkLight mt-2 text-sm sm:text-base">
+                    ඕනෑම ධර්මයක් අඳුනාගන්න මේ ප්‍රශ්න හතර අහන්න:
+                </p>
+            </div>
+
+            <!-- Memory Hook Banner -->
+            <div class="rounded-2xl bg-gradient-to-r from-ink to-[#3E3229] text-parchment p-6 sm:p-7 shadow-md mb-8 text-center relative overflow-hidden">
+                <div class="text-xs uppercase tracking-widest text-goldLight font-semibold mb-2">මතක තබා ගන්න පහසු කෙටි වාක්‍යය</div>
+                <p class="serif-heading text-xl sm:text-2xl md:text-3xl font-bold text-white leading-snug">
+                    “මොකක්ද? මොකද කරන්නේ? කොහොමද පේන්නේ? කොහෙන්ද එන්නේ?”
+                </p>
+            </div>
+
+            <!-- 4 Question Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10">
+                <!-- Q1: Lakkhana -->
+                <div class="dhamma-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="serif-heading text-xl font-bold text-ink">1. ලක්ඛණ</span>
+                            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-bold text-xs">හඳුනා ගැනීම</span>
+                        </div>
+                        <p class="text-base sm:text-lg text-ink font-medium bg-parchmentDark/80 p-3.5 rounded-xl border border-gold/15">
+                            “මේක මොකක්ද? වෙන එකකින් වෙන් කර හඳුනා ගන්නේ කොහොමද?”
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Q2: Rasa -->
+                <div class="dhamma-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="serif-heading text-xl font-bold text-ink">2. රස</span>
+                            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-bold text-xs">රාජකාරිය</span>
+                        </div>
+                        <p class="text-base sm:text-lg text-ink font-medium bg-parchmentDark/80 p-3.5 rounded-xl border border-gold/15">
+                            “මේක මොකක්ද කරන්නේ?”
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Q3: Paccupatthana -->
+                <div class="dhamma-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="serif-heading text-xl font-bold text-ink">3. පච්චුපට්ඨාන</span>
+                            <span class="px-3 py-1 rounded-full bg-gold/15 text-gold font-bold text-xs">පෙනීම / ප්‍රතිඵලය</span>
+                        </div>
+                        <p class="text-base sm:text-lg text-ink font-medium bg-parchmentDark/80 p-3.5 rounded-xl border border-gold/15">
+                            “මේක තියෙන බව අපට දැනෙන්නේ / පෙනෙන්නේ කොහොමද?”
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Q4: Padatthana -->
+                <div class="dhamma-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="serif-heading text-xl font-bold text-ink">4. පදට්ඨාන</span>
+                            <span class="px-3 py-1 rounded-full bg-saffron/15 text-saffron font-bold text-xs">ළඟම හේතුව</span>
+                        </div>
+                        <p class="text-base sm:text-lg text-ink font-medium bg-parchmentDark/80 p-3.5 rounded-xl border border-gold/15">
+                            “මේක හටගන්නේ ළඟම මොකක් නිසාද?”
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Everyday Example: Good Friend -->
+            <div class="dhamma-card rounded-2xl p-6 sm:p-8 border-2 border-gold/30 bg-white">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="w-10 h-10 rounded-full bg-gold/15 text-gold flex items-center justify-center font-bold text-lg">
+                        🤝
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-gold">එදිනෙදා උදාහරණයක්</span>
+                        <h3 class="serif-heading text-xl font-bold text-ink">“හොඳ මිතුරා”</h3>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-xl bg-parchment border border-gold/20">
+                        <div class="text-xs font-bold text-gold mb-1">ලක්ඛණ</div>
+                        <p class="text-sm sm:text-base text-ink font-medium">ඔහු හඳුනාගන්නේ හිතවත් ගතියෙන්</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-parchment border border-gold/20">
+                        <div class="text-xs font-bold text-gold mb-1">රස</div>
+                        <p class="text-sm sm:text-base text-ink font-medium">ඔහු කරන දේ අමාරුවේදී උදව් කිරීමයි</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-parchment border border-gold/20">
+                        <div class="text-xs font-bold text-gold mb-1">පච්චුපට්ඨාන</div>
+                        <p class="text-sm sm:text-base text-ink font-medium">ඔහු ළඟ ඉන්නකොට අපට ආරක්ෂාවක්, විශ්වාසයක් දැනෙනවා</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-saffronLight border border-saffron/25">
+                        <div class="text-xs font-bold text-saffron mb-1">පදට්ඨාන</div>
+                        <p class="text-sm sm:text-base text-ink font-medium">ඒ මිත්‍රත්වය හටගත්තේ එකට ගත කළ කාලය සහ ඇසුර නිසා</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: ධර්මයකට යෙදීම: ක්‍රෝධය (දෝස) -->
+        <section id="sec-dosa" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold tracking-wider uppercase text-saffron">තෙවන කොටස · ප්‍රායෝගික භාවිතය</span>
+                <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                    ධර්මයකට යෙදීම: ක්‍රෝධය (දෝස)
+                </h2>
+                <div class="mt-3 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-saffron/10 border border-saffron/30 text-ink text-sm sm:text-base">
+                    <span class="font-bold text-saffron">සිද්ධිය:</span>
+                    <span>කෙනෙක් ඔබට නින්දා කරනවා.</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+                <!-- 1. Lakkhana -->
+                <div class="dhamma-card rounded-2xl p-5 sm:p-6">
+                    <div class="flex items-center gap-2.5 mb-2">
+                        <span class="w-7 h-7 rounded-full bg-saffron/15 text-saffron font-bold text-sm flex items-center justify-center">1</span>
+                        <h3 class="serif-heading text-lg font-bold text-ink">ලක්ඛණ</h3>
+                    </div>
+                    <p class="text-inkLight text-sm sm:text-base leading-relaxed">
+                        චණ්ඩ බව, රළු බව. සිතේ <strong class="text-ink">“රත් වීමක්”</strong> දැනෙනවා. ක්‍රෝධය අඳුනාගන්නේ එයිනුයි.
+                    </p>
+                </div>
+
+                <!-- 2. Rasa -->
+                <div class="dhamma-card rounded-2xl p-5 sm:p-6">
+                    <div class="flex items-center gap-2.5 mb-2">
+                        <span class="w-7 h-7 rounded-full bg-saffron/15 text-saffron font-bold text-sm flex items-center justify-center">2</span>
+                        <h3 class="serif-heading text-lg font-bold text-ink">රස</h3>
+                    </div>
+                    <p class="text-inkLight text-sm sm:text-base leading-relaxed">
+                        විෂ පැතිරෙනවා වගේ පැතිරීම. ක්‍රෝධය තමන් පිහිටි සිතම දවනවා.
+                    </p>
+                </div>
+
+                <!-- 3. Paccupatthana -->
+                <div class="dhamma-card rounded-2xl p-5 sm:p-6">
+                    <div class="flex items-center gap-2.5 mb-2">
+                        <span class="w-7 h-7 rounded-full bg-saffron/15 text-saffron font-bold text-sm flex items-center justify-center">3</span>
+                        <h3 class="serif-heading text-lg font-bold text-ink">පච්චුපට්ඨාන</h3>
+                    </div>
+                    <p class="text-inkLight text-sm sm:text-base leading-relaxed">
+                        දූෂණය, හිංසනය. මුහුණ රතු වීම, කටහඬ උස් වීම, අනුන්ට රිදවීමට පෙලඹීම පෙනෙන්නේ මෙසේයි.
+                    </p>
+                </div>
+
+                <!-- 4. Padatthana -->
+                <div class="dhamma-card rounded-2xl p-5 sm:p-6 border-saffron/40 bg-saffronLight/60">
+                    <div class="flex items-center gap-2.5 mb-2">
+                        <span class="w-7 h-7 rounded-full bg-saffron text-white font-bold text-sm flex items-center justify-center">4</span>
+                        <h3 class="serif-heading text-lg font-bold text-saffron">පදට්ඨාන</h3>
+                    </div>
+                    <p class="text-ink text-sm sm:text-base leading-relaxed">
+                        <strong>ආඝාත වස්තුව.</strong> “මට නින්දා කළා” කියන කරුණ නැවත නැවත සිතීම ක්‍රෝධයට ළඟම හේතුවයි.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Practical Lesson Callout Box -->
+            <div class="rounded-2xl bg-gradient-to-br from-saffronLight to-amber-50 border-2 border-saffron/40 p-6 sm:p-8 shadow-sm">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-saffron text-white flex items-center justify-center shrink-0 text-xl shadow-xs">
+                        💡
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="serif-heading text-xl font-bold text-saffron">ප්‍රායෝගික පාඩම</h3>
+                        <p class="text-ink text-base sm:text-lg leading-relaxed">
+                            ක්‍රෝධය නැති කරන්න ඕනෑ නම්, <strong>එහි පදට්ඨානය කපන්න.</strong> ඒ කියන්නේ “මට නින්දා කළා” කියන සිතුවිල්ල නැවත නැවත සිතීම නවත්වන්න.
+                        </p>
+                        <div class="pt-3 border-t border-saffron/20 space-y-2 text-sm sm:text-base">
+                            <p class="font-medium text-ink">
+                                “මේ ලක්ෂණ ප්‍රහාණය කරන්න, මේ ලක්ෂණ වඩවන්න” යන්න ප්‍රායෝගිකව කරන්නේ මෙහෙමයි:
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                                <li class="p-3 rounded-xl bg-white/90 border border-saffron/20 flex items-start gap-2">
+                                    <span class="text-saffron font-bold">✕</span>
+                                    <span><strong>ප්‍රහාණය කළ යුතු ධර්මයක් නම්,</strong> එහි පදට්ඨානය ඉවත් කරනවා.</span>
+                                </li>
+                                <li class="p-3 rounded-xl bg-white/90 border border-sage/30 flex items-start gap-2">
+                                    <span class="text-sage font-bold">✓</span>
+                                    <span><strong>වැඩිය යුතු ධර්මයක් නම්,</strong> එහි පදට්ඨානය පෝෂණය කරනවා.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: තවත් ධර්ම කීපයක් (විසුද්ධිමග්ගයේ නිර්වචන, සරල සිංහලෙන්) -->
+        <section id="sec-visuddhi" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-xs font-bold tracking-wider uppercase text-saffron">සිව්වන කොටස · විසුද්ධිමග්ග නිර්වචන</span>
+                    <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                        තවත් ධර්ම කීපයක්
+                    </h2>
+                    <p class="text-inkLight mt-1 text-sm sm:text-base">
+                        විසුද්ධිමග්ගයේ නිර්වචන, සරල සිංහලෙන්
+                    </p>
+                </div>
+
+                <!-- Interactive Controls: Filter & Self-Test Mode -->
+                <div class="flex flex-wrap items-center gap-3">
+                    <!-- Self-Test Toggle Button -->
+                    <button type="button" id="toggle-selftest-btn" onclick="toggleSelfTestMode()" class="px-4 py-2.5 rounded-xl font-semibold text-sm border-2 border-gold bg-white text-ink hover:bg-gold/10 transition flex items-center gap-2 shadow-xs">
+                        <span id="selftest-icon">👁️‍🗨️</span>
+                        <span id="selftest-label">පරීක්ෂා කර බලන්න (Self-Test Mode)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2 mb-6" id="dhamma-filters">
+                <button type="button" onclick="filterDhammas('all')" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-sm font-semibold bg-ink text-white transition">
+                    සියල්ල (6)
+                </button>
+                <button type="button" onclick="filterDhammas('ඵස්ස')" data-filter="ඵස්ස" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    ඵස්ස
+                </button>
+                <button type="button" onclick="filterDhammas('ලෝභ')" data-filter="ලෝභ" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    ලෝභ
+                </button>
+                <button type="button" onclick="filterDhammas('සති')" data-filter="සති" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    සති
+                </button>
+                <button type="button" onclick="filterDhammas('සද්ධා')" data-filter="සද්ධා" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    සද්ධා
+                </button>
+                <button type="button" onclick="filterDhammas('මෙත්තා')" data-filter="මෙත්තා" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    මෙත්තා
+                </button>
+                <button type="button" onclick="filterDhammas('පඤ්ඤා')" data-filter="පඤ්ඤා" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-medium bg-white border border-gold/30 text-ink hover:bg-gold/10 transition">
+                    පඤ්ඤා
+                </button>
+            </div>
+
+            <!-- Self-test helper banner (hidden until active) -->
+            <div id="selftest-banner" class="hidden mb-4 p-3.5 rounded-xl bg-gold/15 border border-gold/40 text-sm text-ink flex items-center justify-between">
+                <span>💡 <strong>ස්වයං පරීක්ෂණ ප්‍රකාරය සක්‍රීයයි:</strong> සඟවා ඇති කොටු මත ක්ලික් (Click / Tap) කර පිළිතුර බලන්න.</span>
+                <button type="button" onclick="revealAllCells()" class="text-xs font-bold underline text-saffron hover:text-ink ml-3 shrink-0">සියල්ල පෙන්වන්න</button>
+            </div>
+
+            <!-- Responsive Table (Desktop) & Cards (Mobile) Container -->
+            <div class="hidden lg:block overflow-hidden rounded-2xl border border-gold/30 bg-white shadow-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-parchmentDark border-b border-gold/30 text-ink font-serif">
+                            <th class="py-4 px-5 font-bold w-32">ධර්මය</th>
+                            <th class="py-4 px-5 font-bold">ලක්ඛණ <span class="block font-sans text-xs font-normal text-inkLight">(මොකක්ද?)</span></th>
+                            <th class="py-4 px-5 font-bold">රස <span class="block font-sans text-xs font-normal text-inkLight">(කරන්නේ?)</span></th>
+                            <th class="py-4 px-5 font-bold">පච්චුපට්ඨාන <span class="block font-sans text-xs font-normal text-inkLight">(පෙනෙන්නේ?)</span></th>
+                            <th class="py-4 px-5 font-bold">පදට්ඨාන <span class="block font-sans text-xs font-normal text-inkLight">(ළඟම හේතුව?)</span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="dhamma-table-body" class="divide-y divide-gold/15 text-sm">
+                        <!-- Populated via JS for synchronized filtering & self-test -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mobile / Tablet Cards View -->
+            <div id="dhamma-cards-container" class="lg:hidden grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Populated via JS -->
+            </div>
+        </section>
+
+        <!-- SECTION 5: ලෞකික ධර්ම එක ධර්මයක් ලෙස — චතුරාර්ය සත්‍යය විග්‍රහය -->
+        <section id="sec-lokiya" class="scroll-mt-24">
+            <div class="dhamma-card rounded-3xl p-6 sm:p-10 border-2 border-gold/35 bg-gradient-to-b from-white to-parchmentDark/60">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-gold/25 mb-6">
+                    <div>
+                        <span class="text-xs font-bold tracking-wider uppercase text-saffron">පස්වන කොටස · ගැඹුරු ධර්ම විග්‍රහය</span>
+                        <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                            ලෞකික ධර්ම එක ධර්මයක් ලෙස
+                        </h2>
+                        <p class="text-inkLight font-medium text-base mt-1">
+                            ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන සහ චතුරාර්ය සත්‍යය – විග්‍රහයක්
+                        </p>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-lg bg-parchmentDark border border-gold/30 text-xs font-medium text-inkLight">
+                        ගුරු පිටපත · 2026-12-13
+                    </span>
+                </div>
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="serif-heading text-lg font-bold text-ink mb-2">1. ඉදිරිපත් කළ අදහස</h3>
+                        <p class="text-inkLight text-sm sm:text-base leading-relaxed">
+                            පරමාර්ථ ධර්ම 82න් එක් එක් ධර්මයට ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන ඇත්තේ යම් සේද, ඒ අයුරින්ම <strong class="text-ink">නව ලෝකෝත්තර ධර්ම හැර ඉතිරි සියලු ලෞකික ධර්ම එකට එකතු කර එක ධර්මයක් ලෙස ගත් විට:</strong>
+                        </p>
+                    </div>
+
+                    <!-- 4-fold analysis of Lokiya Dhamma -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 sm:p-5 rounded-2xl bg-parchment border border-gold/25">
+                            <span class="text-xs font-bold text-gold uppercase">ලක්ඛණ</span>
+                            <div class="serif-heading text-lg font-bold text-ink mt-1">දුක්ඛ ලක්ෂණය</div>
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-parchment border border-gold/25">
+                            <span class="text-xs font-bold text-gold uppercase">රස (කෘත්‍යය)</span>
+                            <div class="serif-heading text-lg font-bold text-ink mt-1">තණ්හාවට ආශ්‍රය වීම</div>
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-parchment border border-gold/25">
+                            <span class="text-xs font-bold text-gold uppercase">පච්චුපට්ඨාන</span>
+                            <div class="serif-heading text-lg font-bold text-ink mt-1">දුක උපදවීම (දුක සමුදය කිරීම)</div>
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-saffronLight border border-saffron/30">
+                            <span class="text-xs font-bold text-saffron uppercase">පදට්ඨාන</span>
+                            <div class="serif-heading text-lg font-bold text-ink mt-1">අවිද්‍යාව</div>
+                            <p class="text-xs text-saffron font-medium mt-1">(අනේකාන්තයි - එකම හේතුව අවිද්‍යාව නොවේ)</p>
+                        </div>
+                    </div>
+
+                    <!-- Deep Insight Block -->
+                    <div class="rounded-2xl bg-ink text-parchment p-6 sm:p-7 space-y-4">
+                        <div class="flex items-start gap-3">
+                            <span class="text-goldLight text-xl mt-0.5">✦</span>
+                            <p class="text-base sm:text-lg font-medium leading-relaxed text-white">
+                                ලෞකික ධර්ම එක ධර්මයක් ලෙස ගෙන එහි සතර පදය ප්‍රඥාවෙන් දැකීම, <span class="text-goldLight font-bold">චතුරාර්ය සත්‍ය අවබෝධයට යන මාර්ගයයි.</span>
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/15 text-sm sm:text-base text-parchment/90 leading-relaxed">
+                            <strong class="text-goldLight">අර්ථය:</strong> අවිද්‍යාවට ද හේතුවක් (<span class="underline decoration-goldLight/60">ආසව</span>) තියෙනවා. එය මුලින්ම දේශනා කළේ සසර කථාවේ “හිස” (ආරම්භක තැන) ලෙස පමණයි. විසුද්ධිමග්ගය, අවිද්‍යාවේ පදට්ඨානය ලෙසද ආසව දක්වනවා.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE QUIZ SECTION: ප්‍රශ්න හතරේ පුහුණුව -->
+        <section id="sec-quiz" class="scroll-mt-24">
+            <div class="mb-6">
+                <span class="text-xs font-bold tracking-wider uppercase text-saffron">අන්තර්ක්‍රියාකාරී අභ්‍යාසය</span>
+                <h2 class="serif-heading text-2xl sm:text-3xl font-bold text-ink mt-1">
+                    ප්‍රශ්න හතරේ පුහුණුව
+                </h2>
+                <p class="text-inkLight mt-1 text-sm sm:text-base">
+                    පහත දැක්වෙන විස්තරය කුමන ධර්මයකට සහ කුමන අංගයකට (ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන) අයත් දැයි හඳුනාගන්න.
+                </p>
+            </div>
+
+            <div class="dhamma-card rounded-3xl p-6 sm:p-8 border-2 border-saffron/30 bg-white">
+                <!-- Quiz Header / Score -->
+                <div class="flex items-center justify-between pb-4 border-b border-gold/20 mb-6">
+                    <div class="text-sm font-medium text-inkLight">
+                        ප්‍රශ්නය <span id="quiz-current-num" class="font-bold text-ink">1</span> / <span id="quiz-total-num">8</span>
+                    </div>
+                    <div class="px-3.5 py-1 rounded-full bg-gold/15 text-ink font-semibold text-sm">
+                        ලකුණු: <span id="quiz-score" class="text-saffron font-bold">0</span>
+                    </div>
+                </div>
+
+                <!-- Quiz Question Area -->
+                <div id="quiz-content" class="fade-in">
+                    <div class="mb-2">
+                        <span id="quiz-dhamma-badge" class="inline-block px-3 py-1 rounded-md bg-ink text-white text-xs font-bold tracking-wide">
+                            ධර්මය: ලෝභ
+                        </span>
+                    </div>
+                    <h3 id="quiz-prompt" class="serif-heading text-xl sm:text-2xl font-bold text-ink mb-6 leading-snug">
+                        “රත් වූ තාච්චියට මස් ඇලෙනවා වගේ ඇලීම” යනු මෙහි කුමක්ද?
+                    </h3>
+
+                    <!-- Options Grid -->
+                    <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6">
+                        <!-- Buttons injected via JS -->
+                    </div>
+
+                    <!-- Feedback Box -->
+                    <div id="quiz-feedback" class="hidden rounded-xl p-4 mb-5 text-sm sm:text-base"></div>
+
+                    <!-- Next Button -->
+                    <div class="flex justify-end">
+                        <button type="button" id="quiz-next-btn" onclick="nextQuizQuestion()" class="hidden px-6 py-2.5 rounded-xl bg-saffron text-white font-semibold hover:bg-saffron/90 transition shadow-sm">
+                            ඊළඟ ප්‍රශ්නය →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Completion Screen -->
+                <div id="quiz-complete" class="hidden text-center py-8 space-y-4">
+                    <div class="w-16 h-16 rounded-full bg-sage/15 text-sage mx-auto flex items-center justify-center text-3xl">
+                        🪷
+                    </div>
+                    <h3 class="serif-heading text-2xl font-bold text-ink">පුහුණුව අවසන්!</h3>
+                    <p class="text-inkLight text-base">
+                        ඔබ ප්‍රශ්න <span id="final-total">8</span> න් <strong id="final-score" class="text-saffron text-lg">0</strong> කට නිවැරදිව පිළිතුරු දුන්නා.
+                    </p>
+                    <button type="button" onclick="restartQuiz()" class="mt-2 px-6 py-2.5 rounded-xl bg-ink text-white font-semibold hover:bg-ink/90 transition">
+                        නැවත පුහුණු වන්න
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-parchmentDark border-t border-gold/25 py-10 px-4 sm:px-6 mt-12">
+        <div class="max-w-5xl mx-auto space-y-4">
+            <div class="p-4 sm:p-5 rounded-2xl bg-white/80 border border-gold/25 text-xs sm:text-sm text-inkLight leading-relaxed">
+                <strong class="text-ink">සටහන:</strong> මෙහි පාලි උද්ධෘත මතකයෙන් ලියූ ඒවායි. දේශනාවට යොදන්න කලින් බුද්ධ ජයන්ති ත්‍රිපිටකයේ අදාළ සූත්‍ර වලින් ඒවා නැවත පරීක්ෂා කර බලන්න.
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-inkLight pt-2">
+                <span>ධර්ම අධ්‍යයන සටහන · ලක්ඛණ, රස, පච්චුපට්ඨාන, පදට්ඨාන</span>
+                <span class="mt-1 sm:mt-0">සබ්බ දානං ධම්ම දානං ජිනාති</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic -->
+    <script>
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Step 4 Interactive Comparison View (4අ vs 4ආ)
+        function setStep4View(mode) {
+            const card4a = document.getElementById('card-4a');
+            const card4b = document.getElementById('card-4b');
+            const grid = document.getElementById('step4-grid');
+
+            const btnBoth = document.getElementById('btn-view-both');
+            const btnNo = document.getElementById('btn-view-no');
+            const btnYes = document.getElementById('btn-view-yes');
+
+            // Reset button styles
+            [btnBoth, btnNo, btnYes].forEach(btn => {
+                btn.classList.remove('bg-white', 'text-ink', 'shadow-xs', 'font-semibold');
+                btn.classList.add('text-inkLight', 'font-medium');
+            });
+
+            if (mode === 'both') {
+                btnBoth.classList.add('bg-white', 'text-ink', 'shadow-xs', 'font-semibold');
+                btnBoth.classList.remove('text-inkLight', 'font-medium');
+                grid.classList.remove('md:grid-cols-1');
+                grid.classList.add('md:grid-cols-2');
+                card4a.classList.remove('hidden');
+                card4b.classList.remove('hidden');
+            } else if (mode === 'no') {
+                btnNo.classList.add('bg-white', 'text-ink', 'shadow-xs', 'font-semibold');
+                btnNo.classList.remove('text-inkLight', 'font-medium');
+                grid.classList.remove('md:grid-cols-2');
+                grid.classList.add('md:grid-cols-1');
+                card4a.classList.remove('hidden');
+                card4b.classList.add('hidden');
+            } else if (mode === 'yes') {
+                btnYes.classList.add('bg-white', 'text-ink', 'shadow-xs', 'font-semibold');
+                btnYes.classList.remove('text-inkLight', 'font-medium');
+                grid.classList.remove('md:grid-cols-2');
+                grid.classList.add('md:grid-cols-1');
+                card4a.classList.add('hidden');
+                card4b.classList.remove('hidden');
+            }
+        }
+
+        // 3. Visuddhimagga 6 Dhammas Data & Interactive Table/Cards
+        const visuddhiDhammas = [
+            {
+                name: 'ඵස්ස',
+                lakkhana: 'ස්පර්ශ වීම',
+                rasa: 'අරමුණ සිතේ ගැටීම',
+                paccupatthana: 'ඇස, රූපය සහ විඤ්ඤාණය එකතු වීම',
+                padatthana: 'සිතට පැමිණි අරමුණ'
+            },
+            {
+                name: 'ලෝභ',
+                lakkhana: 'අරමුණ අල්ලා ගැනීම',
+                rasa: 'රත් වූ තාච්චියට මස් ඇලෙනවා වගේ ඇලීම',
+                paccupatthana: 'අත් නොහැරීම',
+                padatthana: 'බැඳෙන දේවල ආස්වාදය දැකීම'
+            },
+            {
+                name: 'සති',
+                lakkhana: 'සිත ඔබ මොබ නොපාවීම (අපිලාපන)',
+                rasa: 'අමතක නොකිරීම',
+                paccupatthana: 'ආරක්ෂාව, අරමුණට මුහුණලා සිටීම',
+                padatthana: 'ස්ථිර සඤ්ඤාව, සතිපට්ඨාන'
+            },
+            {
+                name: 'සද්ධා',
+                lakkhana: 'විශ්වාස කිරීම, පැහැදීම',
+                rasa: 'දිය පිරිසිදු කරන මැණිකක් වගේ සිත පහදවීම',
+                paccupatthana: 'අපැහැදිලි බව නැති වීම, අධිෂ්ඨානය',
+                padatthana: 'ශ්‍රද්ධා කළ යුතු වස්තුව, සද්ධර්ම ශ්‍රවණය'
+            },
+            {
+                name: 'මෙත්තා',
+                lakkhana: 'හිතසුව පතා පැවැත්ම',
+                rasa: 'හිත සලසා දීම',
+                paccupatthana: 'වෛරය දුරු වීම',
+                padatthana: 'සත්ත්වයන්ගේ ප්‍රිය බව දැකීම'
+            },
+            {
+                name: 'පඤ්ඤා',
+                lakkhana: 'ධර්ම වල ස්වභාවය විනිවිද දැකීම',
+                rasa: 'පහනක් වගේ අරමුණ ආලෝකමත් කිරීම',
+                paccupatthana: 'මුළා නොවීම',
+                padatthana: 'සමාධිය'
+            }
+        ];
+
+        let currentFilter = 'all';
+        let selfTestMode = false;
+
+        function renderVisuddhiSection() {
+            const tableBody = document.getElementById('dhamma-table-body');
+            const cardsContainer = document.getElementById('dhamma-cards-container');
+
+            const filtered = currentFilter === 'all' 
+                ? visuddhiDhammas 
+                : visuddhiDhammas.filter(d => d.name === currentFilter);
+
+            // Render Desktop Table Rows
+            tableBody.innerHTML = filtered.map(d => `
+                <tr class="hover:bg-parchment/70 transition-colors">
+                    <td class="py-4 px-5 font-serif font-bold text-base text-saffron bg-parchment/40">${d.name}</td>
+                    <td class="py-4 px-5 text-ink">
+                        <div onclick="revealCell(this)" class="p-1.5 ${selfTestMode ? 'cell-hidden' : ''}">${d.lakkhana}</div>
+                    </td>
+                    <td class="py-4 px-5 text-ink">
+                        <div onclick="revealCell(this)" class="p-1.5 ${selfTestMode ? 'cell-hidden' : ''}">${d.rasa}</div>
+                    </td>
+                    <td class="py-4 px-5 text-ink">
+                        <div onclick="revealCell(this)" class="p-1.5 ${selfTestMode ? 'cell-hidden' : ''}">${d.paccupatthana}</div>
+                    </td>
+                    <td class="py-4 px-5 text-ink font-medium">
+                        <div onclick="revealCell(this)" class="p-1.5 ${selfTestMode ? 'cell-hidden' : ''}">${d.padatthana}</div>
+                    </td>
+                </tr>
+            `).join('');
+
+            // Render Mobile Cards
+            cardsContainer.innerHTML = filtered.map(d => `
+                <div class="dhamma-card rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center justify-between border-b border-gold/20 pb-2.5">
+                        <h3 class="serif-heading text-xl font-bold text-saffron">${d.name}</h3>
+                        <span class="text-xs text-inkLight">විසුද්ධිමග්ගය</span>
+                    </div>
+                    <div class="space-y-2.5 text-sm">
+                        <div>
+                            <span class="text-xs font-bold text-gold block">ලක්ඛණ (මොකක්ද?):</span>
+                            <div onclick="revealCell(this)" class="text-ink mt-0.5 p-1 ${selfTestMode ? 'cell-hidden' : ''}">${d.lakkhana}</div>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-gold block">රස (කරන්නේ?):</span>
+                            <div onclick="revealCell(this)" class="text-ink mt-0.5 p-1 ${selfTestMode ? 'cell-hidden' : ''}">${d.rasa}</div>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-gold block">පච්චුපට්ඨාන (පෙනෙන්නේ?):</span>
+                            <div onclick="revealCell(this)" class="text-ink mt-0.5 p-1 ${selfTestMode ? 'cell-hidden' : ''}">${d.paccupatthana}</div>
+                        </div>
+                        <div class="pt-1 border-t border-gold/15">
+                            <span class="text-xs font-bold text-saffron block">පදට්ඨාන (ළඟම හේතුව?):</span>
+                            <div onclick="revealCell(this)" class="text-ink font-medium mt-0.5 p-1 ${selfTestMode ? 'cell-hidden' : ''}">${d.padatthana}</div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterDhammas(filter) {
+            currentFilter = filter;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === filter) {
+                    btn.classList.add('bg-ink', 'text-white', 'font-semibold');
+                    btn.classList.remove('bg-white', 'text-ink', 'font-medium');
+                } else {
+                    btn.classList.remove('bg-ink', 'text-white', 'font-semibold');
+                    btn.classList.add('bg-white', 'text-ink', 'font-medium');
+                }
+            });
+            renderVisuddhiSection();
+        }
+
+        function toggleSelfTestMode() {
+            selfTestMode = !selfTestMode;
+            const btn = document.getElementById('toggle-selftest-btn');
+            const label = document.getElementById('selftest-label');
+            const banner = document.getElementById('selftest-banner');
+
+            if (selfTestMode) {
+                btn.classList.add('bg-gold', 'text-white');
+                btn.classList.remove('bg-white', 'text-ink');
+                label.textContent = 'පරීක්ෂණ ප්‍රකාරය අවසන් කරන්න';
+                banner.classList.remove('hidden');
+            } else {
+                btn.classList.remove('bg-gold', 'text-white');
+                btn.classList.add('bg-white', 'text-ink');
+                label.textContent = 'පරීක්ෂා කර බලන්න (Self-Test Mode)';
+                banner.classList.add('hidden');
+            }
+            renderVisuddhiSection();
+        }
+
+        function revealCell(el) {
+            if (el.classList.contains('cell-hidden')) {
+                el.classList.remove('cell-hidden');
+            }
+        }
+
+        function revealAllCells() {
+            document.querySelectorAll('.cell-hidden').forEach(el => {
+                el.classList.remove('cell-hidden');
+            });
+        }
+
+        // 4. Interactive Quiz Logic ("ප්‍රශ්න හතරේ පුහුණුව")
+        const quizQuestions = [
+            {
+                dhamma: 'ලෝභ',
+                prompt: '“රත් වූ තාච්චියට මස් ඇලෙනවා වගේ ඇලීම” යනු ලෝභයේ කුමක්ද?',
+                answer: 'රස',
+                explanation: 'ලෝභය කරන රාජකාරිය (රස) නම් රත් වූ තාච්චියට මස් ඇලෙනවා මෙන් අරමුණේ ඇලීමයි.'
+            },
+            {
+                dhamma: 'ක්‍රෝධය (දෝස)',
+                prompt: '“මට නින්දා කළා යන කරුණ නැවත නැවත සිතීම (ආඝාත වස්තුව)” ක්‍රෝධයේ කුමන අංගයද?',
+                answer: 'පදට්ඨාන',
+                explanation: 'ක්‍රෝධය හටගන්නා ළඟම හේතුව (පදට්ඨාන) ආඝාත වස්තුවයි. ක්‍රෝධය නැති කිරීමට නම් මෙම පදට්ඨානය කැපිය යුතුය.'
+            },
+            {
+                dhamma: 'සද්ධා',
+                prompt: '“දිය පිරිසිදු කරන මැණිකක් වගේ සිත පහදවීම” යනු සද්ධාවේ කුමක්ද?',
+                answer: 'රස',
+                explanation: 'උදකප්පසාදක මැණිකක් ජලය පිරිසිදු කරන්නාක් මෙන් සිත පහදවීම සද්ධාවේ රසයයි (කෘත්‍යයයි).'
+            },
+            {
+                dhamma: 'පඤ්ඤා',
+                prompt: 'ප්‍රඥාව (පඤ්ඤා) හටගැනීමට ළඟම හේතුව (පදට්ඨාන) කුමක්ද?',
+                answer: 'සමාධිය',
+                explanation: 'සමාධිය පදට්ඨානය (ළඟම හේතුව) කරගෙන ප්‍රඥාව උපදී. එහි රසය පහනක් මෙන් අරමුණ ආලෝකමත් කිරීමයි.'
+            },
+            {
+                dhamma: 'සති',
+                prompt: '“සිත ඔබ මොබ නොපාවීම (අපිලාපන)” යනු සතියේ කුමක්ද?',
+                answer: 'ලක්ඛණ',
+                explanation: 'සතිය හඳුනාගන්නා ස්වභාවය (ලක්ඛණ) නම් අරමුණෙහි ගිලී පවතින බව හෙවත් ඔබ මොබ නොපාවීමයි.'
+            },
+            {
+                dhamma: 'මෙත්තා',
+                prompt: '“වෛරය දුරු වීම” යනු මෙත්තාව අපට දැනෙන/පෙනෙන ආකාරයයි. එය කුමක්ද?',
+                answer: 'පච්චුපට්ඨාන',
+                explanation: 'මෙත්තාව පවතින බව වැටහෙන ආකාරය (පච්චුපට්ඨාන) නම් වෛරය දුරු වීමයි.'
+            },
+            {
+                dhamma: 'ලෞකික ධර්ම (සමස්තයක් ලෙස)',
+                prompt: 'නව ලෝකෝත්තර ධර්ම හැර සියලු ලෞකික ධර්ම එක ධර්මයක් ලෙස ගත් විට එහි “දුක්ඛ ලක්ෂණය” කුමක්ද?',
+                answer: 'ලක්ඛණ',
+                explanation: 'සියලු ලෞකික ධර්මයන්ගේ පොදු හඳුනාගැනීමේ ස්වභාවය (ලක්ඛණ) දුක්ඛ ලක්ෂණයයි.'
+            },
+            {
+                dhamma: 'ඵස්ස',
+                prompt: '“ඇස, රූපය සහ විඤ්ඤාණය එකතු වීම” යනු ඵස්සයේ කුමන අංගයද?',
+                answer: 'පච්චුපට්ඨාන',
+                explanation: 'ඵස්සය පෙනෙන/වැටහෙන ආකාරය (පච්චුපට්ඨාන) නම් තින්නං සංගතිය හෙවත් ඇස, රූපය, විඤ්ඤාණය එකතු වීමයි.'
+            }
+        ];
+
+        const fourChoices = ['ලක්ඛණ', 'රස', 'පච්චුපට්ඨාන', 'පදට්ඨාන'];
+        let currentQuizIdx = 0;
+        let quizScore = 0;
+        let questionAnswered = false;
+
+        function loadQuizQuestion() {
+            const q = quizQuestions[currentQuizIdx];
+            questionAnswered = false;
+
+            document.getElementById('quiz-current-num').textContent = currentQuizIdx + 1;
+            document.getElementById('quiz-total-num').textContent = quizQuestions.length;
+            document.getElementById('quiz-dhamma-badge').textContent = `ධර්මය: ${q.dhamma}`;
+            document.getElementById('quiz-prompt').textContent = q.prompt;
+
+            const feedbackEl = document.getElementById('quiz-feedback');
+            feedbackEl.classList.add('hidden');
+            feedbackEl.className = 'hidden rounded-xl p-4 mb-5 text-sm sm:text-base';
+
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = fourChoices.map(choice => `
+                <button type="button" onclick="selectQuizAnswer('${choice}', this)" class="quiz-opt-btn text-left p-4 rounded-xl border-2 border-gold/25 bg-parchment/60 hover:bg-gold/10 hover:border-gold font-serif font-bold text-base sm:text-lg text-ink transition flex items-center justify-between">
+                    <span>${choice}</span>
+                    <span class="opt-status text-sm font-sans"></span>
+                </button>
+            `).join('');
+        }
+
+        function selectQuizAnswer(selected, btnElement) {
+            if (questionAnswered) return;
+            questionAnswered = true;
+
+            const q = quizQuestions[currentQuizIdx];
+            const isCorrect = selected === q.answer;
+            const feedbackEl = document.getElementById('quiz-feedback');
+            const allBtns = document.querySelectorAll('.quiz-opt-btn');
+
+            allBtns.forEach(btn => {
+                btn.disabled = true;
+                const btnText = btn.querySelector('span').textContent;
+                if (btnText === q.answer) {
+                    btn.classList.remove('border-gold/25', 'bg-parchment/60');
+                    btn.classList.add('border-sage', 'bg-emerald-50', 'text-emerald-950');
+                    btn.querySelector('.opt-status').textContent = '✓ නිවැරදියි';
+                } else if (btn === btnElement && !isCorrect) {
+                    btn.classList.remove('border-gold/25', 'bg-parchment/60');
+                    btn.classList.add('border-red-400', 'bg-red-50', 'text-red-900');
+                    btn.querySelector('.opt-status').textContent = '✕ වැරදියි';
+                }
+            });
+
+            if (isCorrect) {
+                quizScore++;
+                document.getElementById('quiz-score').textContent = quizScore;
+                feedbackEl.classList.add('bg-emerald-50', 'border', 'border-sage/40', 'text-emerald-950');
+                feedbackEl.innerHTML = `<strong>සාධු! නිවැරදියි.</strong> ${q.explanation}`;
+            } else {
+                feedbackEl.classList.add('bg-amber-50', 'border', 'border-saffron/40', 'text-ink');
+                feedbackEl.innerHTML = `<strong>නිවැරදි පිළිතුර: ${q.answer}.</strong> ${q.explanation}`;
+            }
+
+            feedbackEl.classList.remove('hidden');
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            currentQuizIdx++;
+            if (currentQuizIdx < quizQuestions.length) {
+                loadQuizQuestion();
+            } else {
+                document.getElementById('quiz-content').classList.add('hidden');
+                document.getElementById('quiz-complete').classList.remove('hidden');
+                document.getElementById('final-total').textContent = quizQuestions.length;
+                document.getElementById('final-score').textContent = quizScore;
+            }
+        }
+
+        function restartQuiz() {
+            currentQuizIdx = 0;
+            quizScore = 0;
+            document.getElementById('quiz-score').textContent = '0';
+            document.getElementById('quiz-complete').classList.add('hidden');
+            document.getElementById('quiz-content').classList.remove('hidden');
+            loadQuizQuestion();
+        }
+
+        // Initialize components on load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderVisuddhiSection();
+            loadQuizQuestion();
+        });
+    </script>
+</body>
+</html>

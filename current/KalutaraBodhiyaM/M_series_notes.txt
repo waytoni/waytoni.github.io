@@ -81,6 +81,7 @@ PDF: pdf::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.
 HTML: URL::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.html
 include::common::KalutaraMSummary
 ## 19
+pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 include::common::KalutaraMSummary
 ## 20
 include::common::KalutaraMSummary

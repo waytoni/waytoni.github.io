@@ -125,6 +125,7 @@ PDF: pdf::docs/25 ශාසනවර්ධනාරාමය හෝමාගම 
 HTML: URL::docs/25 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 025 - 2026 12 05.html
 include::common::HomagamaAllNotes
 ## 26
+ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 include::common::HomagamaAllNotes
 ## 27
 include::common::HomagamaAllNotes

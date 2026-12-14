@@ -20,6 +20,7 @@ img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය pdf::/documents/SutraPDFs/සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය.pdf
 img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය සාරාංශය.jpeg
 ## 24
+ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 include::common::ChiththaChaithasika
 ## 25
 include::common::ChiththaChaithasika
