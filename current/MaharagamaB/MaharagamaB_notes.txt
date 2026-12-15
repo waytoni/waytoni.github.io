@@ -20,9 +20,15 @@ img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය pdf::/documents/SutraPDFs/සිතේ - මනසේ - විඤ්ඤාණයේ හට ගැනීමේ වේගය.pdf
 img::/documents/NotesForDesana/0060 අකුශල සංග්‍ර‍හය සාරාංශය.jpeg
 ## 24
+අකුශල සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-1.html
+මිශ්‍ර‍ක සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-2.html
+බෝධිපාක්ෂික සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-3.html
+සර්ව සංග්‍ර‍හය url::https://pitaka.lk/books/abhidharma-margaya/8-4.html
 ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 include::common::ChiththaChaithasika
 ## 25
+ධර්මයක් අවබෝධ වන ක්‍රම රටාව (PDF) pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
+ධර්මයක් අවබෝධ වන ක්‍රම රටාව (HTML) URL::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.html
 include::common::ChiththaChaithasika
 ## 99
 ## 1000
