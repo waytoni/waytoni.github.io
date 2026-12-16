@@ -28,4 +28,5 @@ img::/documents/NotesForDesana/0006 චක්ෂු සහ ශෝත ප්‍�
 include::common::ChiththaChaithasika
 ## 14
 ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
+include::common::SamuchchayaLakkhana
 ## 1000

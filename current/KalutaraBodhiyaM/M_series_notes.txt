@@ -83,6 +83,7 @@ include::common::KalutaraMSummary
 ## 19
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (PDF) pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (HTML) URL::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.html
+include::common::SamuchchayaLakkhana
 include::common::KalutaraMSummary
 ## 20
 include::common::KalutaraMSummary

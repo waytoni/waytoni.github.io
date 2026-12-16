@@ -26,5 +26,8 @@ img::/documents/NotesForDesana/පටිච්චසමුප්පාදය 01.
 img::/documents/NotesForDesana/පටිච්චසමුප්පාදය 02.jpg
 ## 19
 ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
+## 20
+ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
+include::common::SamuchchayaLakkhana
 ## 200
 ## 1000

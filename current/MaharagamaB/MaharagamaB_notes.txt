@@ -29,6 +29,6 @@ include::common::ChiththaChaithasika
 ## 25
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (PDF) pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (HTML) URL::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.html
-include::common::ChiththaChaithasika
+සමුච්චය සංග්‍රහය සහ ලක්ෂණාදි චතුෂ්කය: – පරමාර්ථ ධර්ම සිතියම pdf::/documents/pdfs/Samuchchaya Lakkhana Chart - Print Outlined.pdf
 ## 99
 ## 1000
