@@ -1,4 +1,23 @@
 
+
+## CARDINFO
+## DATE 
+2026-12-25
+## TITLE 
+නිවන් මග උදෙසා දර්ශන ඥාණය මූලික දේශනා - රත්මලාන ශ්‍රී විමලාරාමය 2026 12 25
+## YOUTUBE_LINK
+# https://www.youtube.com/watch?v=NWrcWm6Je7g
+## NOTES_DESCRIPTION
+# මහා නිදාන සූත්‍රය විස්තරය සංස්කරණය කරන ලද සටහන
+## ZOOMINFO
+https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
+Zoom ID: 899 1349 3367
+Passcode: 100100 
+## NOTES_LOCATION
+/images/Dec25.jpeg
+## NOTES_LOCATION
+# /documents/NotesForDesana/මුල් උපත පසු උපත.jpg
+
 ## CARDINFO
 ## DATE 
 2026-12-17
@@ -13,9 +32,9 @@ https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
 Zoom ID: 899 1349 3367
 Passcode: 100100 
 ## NOTES_LOCATION
-/images/dec17.jpeg
+# /images/dec17.jpeg
 ## NOTES_LOCATION
-# /documents/NotesForDesana/මුල් උපත පසු උපත.jpg
+/documents/NotesForDesana/මුල් උපත පසු උපත.jpg
 
 
 ## CARDINFO
