@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="100%" height="auto">
+  <defs>
+    
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#111111" />
+    </marker>
+    <style>
+      .sinhala {
+        font-family: 'Noto Sans Sinhala', 'Iskoola Pota', 'Nirmala UI', sans-serif;
+        fill: #111111;
+      }
+      
+      .title { font-size: 19px; font-weight: 500; }
+      .label { font-size: 18px; }
+      .list-text { font-size: 18px; }
+      
+      .box {
+        fill: #ffffff;
+        stroke: #333333;
+        stroke-width: 1.2;
+      }
+      .arrow-line {
+        stroke: #111111;
+        stroke-width: 4;
+        fill: none;
+        marker-end: url(#arrow);
+      }
+      .brace {
+        stroke: #111111;
+        stroke-width: 3.2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  
+  <text x="190" y="52" class="sinhala title">සම්පූර්ණ කය සමග භාවිතා වන පංචස්කන්ධය</text>
+  <text x="190" y="80" class="sinhala title">(නාම, සතර මහා භූත රූපය දෙකම ආවරණය වන වෙලාව)</text>
+
+  
+  <rect x="45" y="330" width="150" height="46" class="box" />
+  <text x="120" y="359" text-anchor="middle" class="sinhala label">පංචස්කන්ධය</text>
+
+  
+  <line x1="198" y1="335" x2="262" y2="255" class="arrow-line" />
+  <line x1="198" y1="370" x2="262" y2="475" class="arrow-line" />
+
+  
+  
+  <rect x="272" y="140" width="115" height="145" class="box" />
+  <text x="290" y="168" class="sinhala list-text">රූප</text>
+  <text x="290" y="196" class="sinhala list-text">වේදනා</text>
+  <text x="290" y="224" class="sinhala list-text">සංඥා</text>
+  <text x="290" y="252" class="sinhala list-text">සංස්කාර</text>
+  <text x="290" y="280" class="sinhala list-text">විඤ්ඤාණ</text>
+
+  
+  <line x1="335" y1="160" x2="478" y2="108" class="arrow-line" />
+  <text x="488" y="112" class="sinhala label">සතර මහා භූත රූපය</text>
+
+  
+  <path d="M 380 183 L 402 183 C 406 183 408 185 408 189 L 408 227 C 408 231 411 233 418 233 C 411 233 408 235 408 239 L 408 277 C 408 281 406 283 402 283 L 380 283" class="brace" />
+  <text x="458" y="242" class="sinhala label">නාම ධර්මතා</text>
+
+  
+  <path d="M 628 118 L 642 118 C 646 118 648 120 648 124 L 648 192 C 648 196 651 198 658 198 C 651 198 648 200 648 204 L 648 272 C 648 276 646 278 642 278 L 628 278" class="brace" />
+  <text x="705" y="198" class="sinhala label">භෞතික ස්වභාවය</text>
+
+  
+  
+  <rect x="272" y="425" width="115" height="145" class="box" />
+  <text x="290" y="453" class="sinhala list-text">රූප</text>
+  <text x="290" y="481" class="sinhala list-text">වේදනා</text>
+  <text x="290" y="509" class="sinhala list-text">සංඥා</text>
+  <text x="290" y="537" class="sinhala list-text">සංස්කාර</text>
+  <text x="290" y="565" class="sinhala list-text">විඤ්ඤාණ</text>
+
+  
+  <line x1="335" y1="444" x2="538" y2="413" class="arrow-line" />
+  <text x="562" y="416" class="sinhala label">"රුප්පන" ක්‍රියාව</text>
+
+  
+  <path d="M 400 422 L 424 422 C 429 422 431 424 431 429 L 431 489 C 431 493 434 495 444 495 C 434 495 431 497 431 501 L 431 561 C 431 566 429 568 424 568 L 400 568" class="brace" />
+  <text x="485" y="502" class="sinhala label">මනෝ මුලික අවස්ථාව</text>
+
+  
+  <path d="M 702 382 L 716 382 C 721 382 723 384 723 389 L 723 473 C 723 477 726 479 736 479 C 726 479 723 481 723 485 L 723 569 C 723 574 721 576 716 576 L 702 576" class="brace" />
+  <text x="772" y="476" class="sinhala label">සියුම් අරූපමය</text>
+  <text x="772" y="502" class="sinhala label">තත්වයකි</text>
+</svg>
