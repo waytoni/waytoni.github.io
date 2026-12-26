@@ -43,6 +43,7 @@ include::common::HomagamaAllNotes
 img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 ## 9
 PDF සටහන pdf::docs/09 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 009 - 2026 08 01.pdf
+HTML සටහන (not fully proofread) URL::docs/09 ශාසනවර්ධනාරාමය හෝමාගම මහකටුවාන දේශනා අංක 009 - 2026 08 01.html
 img::/documents/LowRes/ධර්මතා 18 හි උපත.jpeg
 include::common::HomagamaAllNotes
 ## 10
