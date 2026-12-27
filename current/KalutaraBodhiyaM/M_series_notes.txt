@@ -81,11 +81,13 @@ PDF: pdf::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.
 HTML: URL::docs/M 18 Kalutara Bodhiya 2026 12 06 මූලික දේශනා.html
 include::common::KalutaraMSummary
 ## 19
+pdf::docs/M_19_Kalutara_Bodhiya_2026_12_13_මූලික_දේශනා_2026-12-25_2204.pdf
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (PDF) pdf::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.pdf
 ධර්මයක් අවබෝධ වන ක්‍රම රටාව (HTML) URL::/documents/pdfs/ලක්ඛණ රස පච්චුපට්ඨාන පදට්ඨාන.html
 include::common::SamuchchayaLakkhana
 include::common::KalutaraMSummary
 ## 20
+pdf::docs/M_20_Kalutara_Bodhiya_2026_12_20_මූලික_දේශනා_2026-12-25_2233.pdf
 include::common::KalutaraMSummary
 ## 21
 include::common::KalutaraMSummary
