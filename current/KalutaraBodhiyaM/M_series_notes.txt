@@ -90,6 +90,7 @@ include::common::KalutaraMSummary
 pdf::docs/M_20_Kalutara_Bodhiya_2026_12_20_මූලික_දේශනා_2026-12-25_2233.pdf
 include::common::KalutaraMSummary
 ## 21
+දේශනාවේ හරය url::https://www.youtube.com/watch?v=C4myVAWc9_A
 include::common::KalutaraMSummary
 ## 22
 include::common::KalutaraMSummary
