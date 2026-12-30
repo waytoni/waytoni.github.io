@@ -41,7 +41,7 @@ CHANNELS = [
         "channel_id": "UC63kf7W9KLLCj0jK6HF5PdA",
         # Only videos whose title contains this phrase will be added.
         # Set to None to accept all videos from the channel.
-        "after_date": "2026-10-01",
+        "after_date": "2026-12-29",
         "filter_phrase": "Kalutara Bodhiya",
         "ytlinks_file": "current/KalutaraBodhiyaM/M_series_ytlinks.txt",
     },
@@ -73,14 +73,14 @@ CHANNELS = [
     {
         "name": "Lions Club Anuradhapura series",
         "channel_id": "UC63kf7W9KLLCj0jK6HF5PdA",
-        "filter_phrase": "Ruwanmaliseya 1:30 PM",
+        "filter_phrase": "Ruwanmaliseya 1:30",
         "ytlinks_file": "current/AnuradhapuraA/AnuradhapuraA_ytlinks.txt",
     },
     {
-        "name": "Anuradhapura Ruwanmaliseya Podo Dina series",
+        "name": "Anuradhapura Ruwanmaliseya Poho Dina series",
         "channel_id": "UC63kf7W9KLLCj0jK6HF5PdA",
         "after_date": "2026-10-20",
-        "filter_phrase": "Ruwanmaliseya 8:00 AM",
+        "filter_phrase": "Ruwanmaliseya 8:00",
         "ytlinks_file": "current/RuwanweliMahaSeya/RuwanweliMahaSeya_ytlinks.txt",
     },
     # Add more channels as needed:
