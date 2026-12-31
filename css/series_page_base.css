@@ -44,10 +44,14 @@ body {
 .content-body { font-size: 15px; }
 
 .hero-section {
-    background: linear-gradient(rgba(44, 85, 48, 0.85), rgba(44, 85, 48, 0.85)),
+    background:
+        url('/images/favicon_io_261229/android-chrome-192x192.png') left 20px center / auto min(75%, 140px) no-repeat,
+        linear-gradient(rgba(44, 85, 48, 0.85), rgba(44, 85, 48, 0.85)),
         var(--hero-bg-image) center/cover no-repeat;
     color: var(--light-text);
     padding: var(--hero-padding);
+    padding-left: 170px;
+    padding-right: 170px;
     text-align: center;
     margin-bottom: var(--hero-margin-bottom);
     border-radius: 0 0 var(--border-radius) var(--border-radius);
@@ -256,6 +260,17 @@ body {
     
     .youtube-frame {
         height: 300px;
+    }
+
+    .hero-section {
+        /* extra green veil on top fades the logo so text stays readable */
+        background:
+            linear-gradient(rgba(44, 85, 48, 0.65), rgba(44, 85, 48, 0.65)),
+            url('/images/favicon_io_261229/android-chrome-192x192.png') left 10px center / auto min(75%, 120px) no-repeat,
+            linear-gradient(rgba(44, 85, 48, 0.85), rgba(44, 85, 48, 0.85)),
+            var(--hero-bg-image) center/cover no-repeat;
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     .hero-section h1 {
