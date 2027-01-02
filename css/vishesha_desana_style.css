@@ -2,7 +2,7 @@ input, select, textarea, button {
     font-family: inherit;
 }
 
-
+/*
     :root {
     --primary-color: #2c5530;
     --secondary-color: #6b8e23;
@@ -14,7 +14,29 @@ input, select, textarea, button {
     --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     --dark-color: var(--primary-color);
     }
+    */
     
+/* series_page_base.css */
+:root {
+    /* Base theme variables (can be overridden by theme files) */
+    --hero-bg-image: url('/images/KalutharaBodhiya.jpeg');
+    --hero-padding: 20px 20px;
+    --hero-margin-bottom: 30px;
+    --hero-h1-size: 1.8rem;
+    --hero-h2-size: 1.2rem;
+    
+    --primary-color: #2c5530;
+    --secondary-color: #6b8e23;
+    --accent-color: #d4af37;
+    --light-bg: #f8f9fa;
+    --dark-text: #333;
+    --light-text: #fff;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --dark-color: var(--primary-color);
+}
+
+
     * {
         box-sizing: border-box;
         margin: 0;
@@ -224,6 +246,53 @@ input, select, textarea, button {
         margin-bottom: 0.5rem;
     }
     
+
+.hero-section {
+    background:
+        url('/images/favicon_io_261229/android-chrome-192x192.png') left 20px center / auto min(75%, 140px) no-repeat,
+        linear-gradient(rgba(44, 85, 48, 0.85), rgba(44, 85, 48, 0.85)),
+        var(--hero-bg-image) center/cover no-repeat;
+    color: var(--light-text);
+    padding: var(--hero-padding);
+    padding-left: 170px;
+    padding-right: 170px;
+    text-align: center;
+    margin-bottom: var(--hero-margin-bottom);
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+.hero-section h1 {
+    margin: 0 0 0px;
+    font-size: var(--hero-h1-size);
+}
+
+.hero-section h2 {
+    margin: 0 0 5px;
+    font-size: var(--hero-h2-size);
+    font-weight: normal;
+}
+
+.hero-section h2 a {
+    margin: 0 0 15px;
+    color: var(--accent-color);
+    font-size: var(--hero-h2-size);
+    font-weight: normal;
+}
+
+.hero-section h2 a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+    color: #f0c850;
+}
+
+.hero-section p {
+    margin: 0px 0;
+    font-size: 1rem;
+}
+
+
+
+
     /* Responsive */
     @media (max-width: 768px) {
         .card-container {

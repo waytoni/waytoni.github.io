@@ -1,4 +1,40 @@
 
+## CARDINFO
+## DATE 
+2027-01-15
+## TITLE 
+මාකුඹුර පුරාණ විහාරයේ පැවැත්වෙන දේශනාව 2027 01 15
+# ## YOUTUBE_LINK
+# ## NOTES_DESCRIPTION
+# මහා නිදාන සූත්‍රය විස්තරය සංස්කරණය කරන ලද සටහන
+## ZOOMINFO
+https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
+Zoom ID: 899 1349 3367
+Passcode: 100100 
+# ## NOTES_DESCRIPTION
+# English Version
+# ## NOTES_LOCATION
+# https://www.youtube.com/watch?v=_ecbO3JhG-E
+
+## CARDINFO
+## DATE 
+2027-01-01
+## TITLE 
+2027 නව වසරේ අළුත් විදියට සරුංගල් යවමු 2027 01 01
+## YOUTUBE_LINK
+https://www.youtube.com/watch?v=kPLaTdf7dq0
+# ## NOTES_DESCRIPTION
+# මහා නිදාන සූත්‍රය විස්තරය සංස්කරණය කරන ලද සටහන
+# ## ZOOMINFO
+# https://us06web.zoom.us/j/89913493367?pwd=UkQ2LzlUTUpKRG9QQTk5YUdTa0FIUT09
+# Zoom ID: 899 1349 3367
+# Passcode: 100100 
+## NOTES_DESCRIPTION
+English Version
+## NOTES_LOCATION
+https://www.youtube.com/watch?v=_ecbO3JhG-E
+
+
 
 ## CARDINFO
 ## DATE 
